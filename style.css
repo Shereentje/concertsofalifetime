@@ -1,0 +1,170 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+/* geeft aan dat dit de ruimte is dat je zelf kan aanpassen en niet wat de browser qua ruimte aangeeft */
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff;
+  color: #333;
+}
+
+img {
+  height: 150px;
+  width: 150 px;
+  background-position: center;
+}
+
+nav ul {
+  list-style: none;
+  /* L: haalt het bolletje weg aan de linker kant */
+  text-decoration:none;
+  padding: 1em;
+  margin: 0;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  background-color: #06590a;
+    text-decoration: none;
+  font-size: 18px;
+  color: #ffffff;
+  padding: 10px;
+  background-color: rgb(64, 152, 96);
+  transition: color 0.3s;
+}
+
+
+nav ul li {
+  display: flex-end;
+  /* zet de inhoud van nav naast elkaar */
+  justify-content: flex-around;
+  /* verdeelt ruimte tussen logo en menu */
+  align-items: baseline;
+  /* centreert verticaal */
+  background-color: #f0f0f0;
+}
+
+nav ul li a {
+  text-decoration: none;
+  font-size: 18px;
+  color: #ffffff;
+  padding: 10px;
+  background-color: rgb(64, 152, 96);
+  transition: color 0.3s;
+
+}
+
+nav ul li a:hover {
+  color: rgb(0, 0, 0);
+  background-color: #ffffff;
+}
+
+p{
+  color: hsl(0, 0%, 0%);
+  font-size: medium;
+  text-align: center;
+padding-top: 10p;
+}
+
+/* !!: padding nog goed doen */
+
+/* !: kleuren aanpassen van de H's */
+h1 {
+  color: rgb(14, 85, 40);
+  font-size: 25px;
+  text-align: center;
+  padding-top: .2em;
+  padding-left: .5em;
+}
+
+h2 {
+  color: rgb(14, 85, 40);
+  font-size: 30px;
+  margin: 1em;
+  text-align: left;
+  padding-top: 2em;
+  padding-left: 2em;
+}
+
+h3 {
+  color: rgb(14, 85, 40);
+  font-size: 30px;
+  margin: 1em;
+  text-align: left;
+  padding-top: 2em;
+  padding-left: 2em;
+}
+
+h4 {
+  color: rgb(14, 85, 40);
+  font-size: 30px;
+  margin: 1em;
+  text-align: left;
+  padding-top: 2em;
+  padding-left: 2em;
+}
+
+.custom-list {
+  list-style: decimal;
+  /* zal de standaard zijn: 1, 2, 3 */
+  padding-left: 5em;
+  color: #3c2d2d;
+}
+
+.custom-list li {
+  margin: 0.5rem 0;
+  font-size: 1em;
+}
+
+/*!: deze nog goed doen  */
+p {
+  color: rgb(0, 0, 0);
+  font-size: 12px;
+  margin: .2;
+  text-align: left;
+  padding-top: .2em;
+  padding-left: 5em;
+}
+
+/*deze nog aanpassen, hoord geen goede element te zijn voor html*/
+
+.read-more-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #4CAF50;
+  color: white;
+  text-decoration: none;
+  /* verwijdert de underline */
+  border-radius: 5px;
+  /* afgeronde hoeken */
+  font-size: 16px;
+  transition: background-color 0.6s ease;
+}
+
+.read-more-btn:hover {
+  background-color: #06590a;
+}
+
+grid-container img:hover {
+  transform: scale(1.05);
+  filter: none;
+  object-fit: cover;
+}
+
+footer {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: .8em;
+  font-weight: lighter;
+  background-color: #5e775f;
+  padding: .2em;
+  text-align:center;
+  margin-top: 2em;
+}
+
+video {
+    width: 300px;
+}
